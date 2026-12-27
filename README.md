@@ -11,11 +11,6 @@
   - 📈 Operational Research
   - 💵 Finances
   - 💼 Startups
-- 😁 Hobbies:
-  - 👨🏻‍💻 Programming
-  - 📽️ Watch movies and series
-  - 💪🏻 Gym
-  - 👨🏻‍🏫 Teach
 - 🚀 Improving personal projects in the area of ​​technology and entrepreneurship
 
 ## Status
